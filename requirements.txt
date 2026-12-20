@@ -1,5 +1,4 @@
-tensorflow
+streamlit
+tensorflow-cpu
 numpy
-matplotlib
 pillow
-scikit-learn
